@@ -24,8 +24,8 @@ curl --include "https://gitlab.example.com/-/jira_connect/oauth_application_id"
 
 ## Want to know when there's an easier way?
 
-I'm working on a small agent that will fix this without opening your firewall. It'll run inside your network and only send data out, so commits, merge requests, pipelines and deployments show up in Jira on their own.
+We're working on a small agent that will fix this without opening your firewall. It'll run inside your network and only send data out, so commits, merge requests, pipelines and deployments show up in Jira on their own.
 
-[Join the waitlist](https://jira-gitlab-firewall-guide.vercel.app/?src=github#early-list). It's free, and I'll email you when it's out.
+[Join the waitlist](https://jira-gitlab-firewall-guide.vercel.app/?src=github#early-list). It's free, and we'll email you when it's out.
 
-Solved it another way? Open an issue and tell me how, and I'll add it here.
+Solved it another way? Open an issue and tell us how, and we'll add it here.
